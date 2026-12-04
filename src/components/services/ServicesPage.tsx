@@ -36,7 +36,7 @@ export function ServicesPage() {
       </section>
 
       <section
-        className="bg-[color:var(--color-surface)] px-4 py-14 sm:px-6 sm:py-18 lg:px-8 lg:py-22"
+        className="border-y border-[color:var(--color-border)] bg-white px-4 py-14 sm:px-6 sm:py-18 lg:px-8 lg:py-22"
         aria-labelledby="service-areas-title"
       >
         <div className="mx-auto w-full max-w-7xl">
@@ -53,7 +53,7 @@ export function ServicesPage() {
             </p>
           </div>
 
-          <div className="mt-10 divide-y divide-[color:var(--color-border-strong)] border-y border-[color:var(--color-border-strong)] bg-white">
+          <div className="mt-10">
             <ServiceAreasExplorer areas={activeServiceAreas} />
           </div>
         </div>
