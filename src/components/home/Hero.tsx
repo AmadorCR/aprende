@@ -21,9 +21,11 @@ export function Hero() {
           <h1 className="mt-5 max-w-3xl text-[clamp(2.35rem,8vw,4.65rem)] font-bold leading-[1.02] text-[color:var(--color-ink)]">
             {homeHero.title}
           </h1>
-          <p className="mt-6 max-w-2xl text-base leading-8 text-[color:var(--color-muted)] sm:text-lg">
-            {homeHero.description}
-          </p>
+          <div className="mt-6 max-w-2xl space-y-3 text-base leading-8 text-[color:var(--color-muted)] sm:text-lg">
+            {homeHero.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a

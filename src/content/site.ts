@@ -5,9 +5,11 @@ export const siteConfig = {
   motto: "Lema principal",
   homeHero: {
     eyebrow: "Aprende · Centro Multidisciplinar",
-    title: "Atención especializada, centrada en cada persona.",
-    description:
-      "Un espacio multidisciplinar donde abordamos el aprendizaje, la comunicación y el lenguaje, la terapia psicológica, la neuropsicología y la evaluación desde una atención individualizada.",
+    title: "Diferentes formas de aprender, crecer y avanzar.",
+    paragraphs: [
+      "En Aprende somos un centro multidisciplinar de Priego de Córdoba especializado en aprendizaje, comunicación, lenguaje, psicología y neuropsicología.",
+      "Acompañamos a niños, adolescentes, adultos y familias mediante una atención individualizada, respetando las necesidades, capacidades y ritmos de cada persona.",
+    ],
     primaryCTA: {
       label: "Hablar por WhatsApp",
       href: null,

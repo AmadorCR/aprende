@@ -139,12 +139,14 @@ Aprende, recupera y prospera.
 
 Debe existir un mensaje introductorio breve.
 
-Contenido inicial configurable centralizado en `src/content/site.ts`:
+Contenido configurable centralizado en `src/content/site.ts`:
 
 ```text
 eyebrow: "Aprende · Centro Multidisciplinar"
-title: "Atencion especializada, centrada en cada persona."
-description: "Un espacio multidisciplinar donde abordamos el aprendizaje, la comunicacion y el lenguaje, la terapia psicologica, la neuropsicologia y la evaluacion desde una atencion individualizada."
+title: "Diferentes formas de aprender, crecer y avanzar."
+paragraphs:
+  - "En Aprende somos un centro multidisciplinar de Priego de Córdoba especializado en aprendizaje, comunicación, lenguaje, psicología y neuropsicología."
+  - "Acompañamos a niños, adolescentes, adultos y familias mediante una atención individualizada, respetando las necesidades, capacidades y ritmos de cada persona."
 primaryCTA: "Hablar por WhatsApp"
 secondaryCTA: "Conocer nuestros servicios" -> /servicios
 slogan: "Aprende, recupera y prospera."
