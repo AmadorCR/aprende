@@ -36,20 +36,22 @@ export function HighlightsCarousel({ highlights }: HighlightsCarouselProps) {
       className="overflow-hidden rounded-[1.75rem] border border-[color:var(--color-border)] bg-white shadow-[0_18px_45px_rgba(23,23,23,0.06)]"
       aria-label="Destacados de Aprende"
     >
-      <div className="relative aspect-[16/10] bg-[color:var(--color-surface)]">
-        <Image
-          src={activeHighlight.image.src}
-          alt={activeHighlight.image.alt}
-          fill
-          className="object-cover"
-          sizes="(min-width: 1024px) 42vw, 100vw"
-          priority
-        />
-      </div>
+      {activeHighlight.image ? (
+        <div className="relative aspect-[16/10] bg-[color:var(--color-surface)]">
+          <Image
+            src={activeHighlight.image.src}
+            alt={activeHighlight.image.alt}
+            fill
+            className="object-cover"
+            sizes="(min-width: 1024px) 42vw, 100vw"
+            priority
+          />
+        </div>
+      ) : null}
 
       <div className="p-5 sm:p-6">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[color:var(--color-brand-purple-strong)]">
-          Destacado
+          {activeHighlight.label ?? "Destacado"}
         </p>
         <h2 className="mt-3 text-xl font-semibold leading-tight text-[color:var(--color-ink)]">
           {activeHighlight.title}
@@ -57,14 +59,19 @@ export function HighlightsCarousel({ highlights }: HighlightsCarouselProps) {
         <p className="mt-3 text-sm leading-6 text-[color:var(--color-muted)]">
           {activeHighlight.description}
         </p>
+        {activeHighlight.additionalParagraphs?.map((paragraph) => (
+          <p key={paragraph} className="mt-3 text-sm leading-6 text-[color:var(--color-muted)]">
+            {paragraph}
+          </p>
+        ))}
 
-        <div className="mt-5 flex items-center justify-between gap-4">
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
           {activeHighlight.href ? (
             <Link
               href={activeHighlight.href}
-              className="rounded-md text-sm font-semibold text-[color:var(--color-brand-purple-strong)] underline-offset-4 transition hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--color-brand-purple)] motion-reduce:transition-none"
+              className="inline-flex min-h-11 items-center rounded-full bg-[color:var(--color-brand-purple-strong)] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[color:var(--color-brand-pink-strong)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--color-brand-purple)] motion-reduce:transition-none"
             >
-              Más información
+              {activeHighlight.linkLabel ?? "Más información"}
             </Link>
           ) : (
             <span aria-hidden="true" />

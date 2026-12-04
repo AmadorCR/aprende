@@ -7,7 +7,7 @@ export const siteSeo = {
     "Centro multidisciplinar en Priego de Córdoba especializado en aprendizaje, comunicación y lenguaje, psicología, neuropsicología, evaluación y orientación.",
   locale: "es_ES",
   favicon: "/images/branding/aprende-isotipo.jpg",
-  publicRoutes: ["/", "/servicios", "/equipo", "/centro"] as const,
+  publicRoutes: ["/", "/servicios", "/equipo", "/centro", "/becas-neae"] as const,
   legalRoutes: ["/aviso-legal", "/privacidad", "/cookies"] as const,
 };
 

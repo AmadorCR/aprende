@@ -2,7 +2,10 @@ export type Highlight = {
   id: string;
   title: string;
   description: string;
-  image: {
+  label?: string;
+  additionalParagraphs?: readonly string[];
+  linkLabel?: string;
+  image?: {
     src: string;
     alt: string;
   };
@@ -13,20 +16,19 @@ export type Highlight = {
   order: number;
 };
 
-// DEMO content only. Replace these items with real Aprende highlights before production.
 export const highlights = [
   {
-    id: "demo-neae",
-    title: "DEMO · Becas NEAE",
-    description: "Ejemplo de aviso destacado sobre plazos y solicitudes.",
-    image: {
-      src: "/images/highlights/demo-neae.svg",
-      alt: "Gráfico demo para becas NEAE",
-    },
-    href: null,
+    id: "becas-neae",
+    label: "Ayudas y becas",
+    title: "Becas NEAE: acompañamos a tu familia",
+    description: "En Aprende te orientamos sobre las ayudas destinadas al alumnado con necesidades específicas de apoyo educativo.",
+    additionalParagraphs: [
+      "Te ayudamos a conocer los requisitos, resolver tus dudas y planificar la intervención educativa que tu hijo o hija necesita.",
+      "Infórmate sobre futuras convocatorias.",
+    ],
+    href: "/becas-neae",
+    linkLabel: "Solicita información",
     enabled: true,
-    startDate: "2026-01-01",
-    endDate: "2027-12-31",
     order: 1,
   },
   {
