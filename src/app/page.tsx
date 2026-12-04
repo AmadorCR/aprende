@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { Hero } from "@/components/home/Hero";
 import { HelpAreas } from "@/components/home/HelpAreas";
+import { ConsultationIntro } from "@/components/home/ConsultationIntro";
 import { TeamIntro } from "@/components/home/TeamIntro";
 import { CenterIntro } from "@/components/home/CenterIntro";
 import { ContactCTA } from "@/components/home/ContactCTA";
@@ -19,6 +20,7 @@ export default function Home() {
     <main>
       <Hero />
       <HelpAreas />
+      <ConsultationIntro />
       <TeamIntro />
       <CenterIntro />
       <ContactCTA />
