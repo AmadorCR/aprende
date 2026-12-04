@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 
+import { CenterVideo } from "@/components/center/CenterVideo";
 import { centerSpaces } from "@/content/center";
 import { siteConfig } from "@/content/site";
 import { createMailtoHref, createWhatsAppHref } from "@/lib/contact";
@@ -64,6 +65,22 @@ export default function CentroPageRoute() {
               ))}
             </div>
           </section>
+        </div>
+      </section>
+
+      <section className="bg-white px-4 py-14 sm:px-6 sm:py-18 lg:px-8 lg:py-22" aria-labelledby="center-video-title">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 lg:grid-cols-[0.42fr_0.58fr] lg:gap-14">
+          <div className="space-y-4 text-base leading-7 text-[color:var(--color-muted)]">
+            <h2 id="center-video-title" className="text-3xl font-bold leading-tight text-[color:var(--color-ink)] sm:text-4xl">
+              Descubre Aprende desde dentro
+            </h2>
+            <p className="text-lg font-semibold text-[color:var(--color-ink)]">Mucho más que un centro, un espacio donde crecer.</p>
+            <p>Sabemos lo importante que es encontrar un lugar en el que sentirse escuchado, comprendido y acompañado.</p>
+            <p>Por eso, queremos abrirte las puertas de Aprende y mostrarte quiénes somos, cómo trabajamos y el espacio que hemos creado para acompañar a cada persona en su propio proceso.</p>
+            <p>Dale al play y conócenos un poquito más.</p>
+            <p className="font-semibold text-[color:var(--color-brand-purple-strong)]">{siteConfig.slogan}</p>
+          </div>
+          <CenterVideo />
         </div>
       </section>
 
