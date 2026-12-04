@@ -108,7 +108,7 @@ En definitiva, mi forma de trabajar combina evaluación, individualización, est
     experienceAreas: [],
     areas: ["terapia-psicologica"],
     image: {
-      src: "/images/team/irene-zamora.jpg",
+      src: "/images/team/irene-zamora.jpeg",
       alt: "Irene Zamora",
     },
     enabled: true,
